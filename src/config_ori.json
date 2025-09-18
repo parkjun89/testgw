@@ -1,0 +1,27 @@
+{
+    "api": {
+      "host":"221.133.48.193",
+      "port": 23479,
+      "realtimedata_path":"/sensors/{sensor-identifier}/realtime-data"
+    },
+    "virtualmodel": {
+      "host":"192.168.20.130",
+      "port": 9090,
+      "path":"/virtualmodel"
+    },
+    "zigbee": {
+      "comport": "COM14",
+      "baudrate": 115200
+    },
+    "database": {
+      "dbhost": "127.0.0.1",
+      "dbid": "smailfarm",
+      "dbpass": "smailfarmaa!@12",
+      "dbport": 3306,
+      "dbname": "smailfarm"
+    },
+    "timer": {
+      "interval": 60000
+    }
+  }
+  

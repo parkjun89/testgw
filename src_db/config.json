@@ -1,0 +1,20 @@
+{
+    "api": {
+      "port": 9090
+    },
+    "zigbee": {
+      "comport": "COM14",
+      "baudrate": 115200
+    },
+    "database": {
+      "dbhost": "221.133.48.194",
+      "dbid": "elsys",
+      "dbpass": "Elsys@03!",
+      "dbport": 21357,
+      "dbname": "virtualSensor"
+    },
+    "timer": {
+      "interval": 60000
+    }
+  }
+  

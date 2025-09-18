@@ -1,0 +1,41 @@
+{
+    "api": {
+      "host":"221.133.48.193",
+      "port": 23479,
+      "realtimedata_path":"/sensors/{sensor-identifier}/realtime-data"
+    },
+    "virtualmodel_info":{
+      "imageIdtfNm":"liv_virtual",
+      "imageTag":"0.5"
+    },
+    "virtualmodel_temp": {
+      "host":"127.0.0.1",
+      "port": 8020,
+      "path":"/predict"
+    },
+    "virtualmodel_humi": {
+      "host":"127.0.0.1",
+      "port": 8030,
+      "path":"/predict"
+    },
+    "virtualmodel_amm": {
+      "host":"127.0.0.1",
+      "port": 8040,
+      "path":"/predict"
+    },
+    "zigbee": {
+      "comport": "COM14",
+      "baudrate": 115200
+    },
+    "database": {
+      "dbhost": "127.0.0.1",
+      "dbid": "root",
+      "dbpass": "rootaa",
+      "dbport": 3306,
+      "dbname": "smailfarm"
+    },
+    "timer": {
+      "interval": 60000
+    }
+  }
+  
